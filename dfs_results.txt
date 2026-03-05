@@ -1,0 +1,26 @@
+Vertex   | Disc.  | Finish
+-------------------------
+A        | 1      | 16    
+B        | 2      | 13    
+C        | 3      | 10    
+D        | 14     | 15    
+E        | 5      | 6     
+F        | 11     | 12    
+G        | 4      | 7     
+H        | 8      | 9     
+
+Edge Classifications:
+-------------------------
+A -> B: Tree edge
+B -> C: Tree edge
+C -> G: Tree edge
+G -> E: Tree edge
+E -> B: Back edge
+E -> C: Back edge
+C -> H: Tree edge
+H -> A: Back edge
+H -> B: Back edge
+B -> F: Tree edge
+F -> E: Cross edge
+A -> D: Tree edge
+D -> F: Cross edge
